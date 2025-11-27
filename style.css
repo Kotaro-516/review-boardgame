@@ -1,0 +1,114 @@
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    line-height: 1.8;
+    color: #333;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Mochiy Pop One', sans-serif;
+}
+
+header {
+    background-color: #4a90e2; /* Blue from the book */
+    color: white;
+    text-align: center;
+    padding: 2em 1em;
+    border-bottom: 5px solid #d0021b; /* Red from the chair */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+main {
+    max-width: 800px;
+    margin: 2em auto;
+    padding: 0 1em;
+}
+
+section {
+    background-color: white;
+    border-radius: 15px;
+    padding: 2em;
+    margin-bottom: 2em;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #d0021b; /* Red */
+    border-bottom: 3px solid #b8e986; /* Green from the bottle */
+    padding-bottom: 0.5em;
+    margin-top: 0;
+}
+
+h3 {
+    color: #4a90e2; /* Blue */
+}
+
+.game-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 1.5em auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+ul, ol {
+    padding-left: 1.5em;
+}
+
+li {
+    margin-bottom: 0.5em;
+}
+
+strong {
+    color: #d0021b;
+}
+
+.example, .turn, .review-point {
+    background-color: #f4f4f4;
+    border-left: 5px solid #9b9b9b; /* Gray from the mouse */
+    padding: 1.5em;
+    margin: 1.5em 0;
+    border-radius: 0 8px 8px 0;
+}
+
+.play-report .turn {
+    border-left-color: #4a90e2;
+}
+
+.product-link {
+    text-align: center;
+}
+
+.product-link a {
+    display: inline-block;
+    background-color: #d0021b;
+    color: white;
+    padding: 1em 2em;
+    text-decoration: none;
+    font-family: 'Mochiy Pop One', sans-serif;
+    border-radius: 50px;
+    font-size: 1.2em;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 10px rgba(208, 2, 27, 0.4);
+}
+
+.product-link a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(208, 2, 27, 0.5);
+}
+
+footer {
+    text-align: center;
+    padding: 1.5em 0;
+    margin-top: 2em;
+    color: #999;
+    font-size: 0.9em;
+}
